@@ -1,0 +1,21 @@
+table {
+  border: 2px solid rgb(12, 12, 12);
+}
+caption {
+  padding: 10px;
+  font-weight: bold;
+}
+thead,
+tfoot {
+  background-color: rgb(175, 193, 201);
+}
+
+th,
+td {
+  border: 1px solid rgb(0, 0, 0);
+  padding: 8px 10px;
+}
+
+td:last-of-type {
+  text-align: center;
+}
